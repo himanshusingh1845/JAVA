@@ -8,9 +8,7 @@ public class Demo {
 	
     int roll_no;
 	
-	public static void main(String[] args) {
-
-		
+	public static void main(String[] args) {		
 Demo d = new Demo();
 		
 d.Id=1;
@@ -20,9 +18,6 @@ d.Name="Rahul";
 d.roll_no=110;
 		
 System.out.println(d.Id);
-
-
-		
 System.out.println(d.Name);
 	}
 
