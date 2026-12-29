@@ -13,6 +13,10 @@ Calculate the width using right - left.
 
 Calculate the current area and update maxWater if the area is larger.
 
+
+
+
+
 Move the pointer with the smaller height inward because the shorter line limits the water capacity.
 
 Repeat until both pointers meet.
