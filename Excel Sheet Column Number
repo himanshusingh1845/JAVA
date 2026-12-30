@@ -3,11 +3,6 @@ public int titleToNumber(String columnTitle) {
 int result = 0;
 
         for (int i = 0; i < columnTitle.length(); i++) {
-
-
-
-
-
             int value = columnTitle.charAt(i) - 'A' + 1;
 
             result = result * 26 + value;
@@ -19,8 +14,6 @@ int result = 0;
     }
 
 }
-
-
 // Problem Statement
 
 Given a string columnTitle representing an Excel column title, return its corresponding column number.//
