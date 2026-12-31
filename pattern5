@@ -2,8 +2,6 @@ import java.util.*;
 
 public class Geeks {
 
-
-    
     public static void printPattern(int n)
     {
 
@@ -16,9 +14,6 @@ public class Geeks {
 
                 System.out.print("*");
             }
-
-
-
             System.out.println();
         }
     }
