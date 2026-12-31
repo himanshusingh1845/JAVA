@@ -4,8 +4,6 @@ public class Geeks {
     
     public static void printPattern(int n)
     {
-
-
         int i, j;
         int num = 1;
         
@@ -24,6 +22,7 @@ public class Geeks {
             System.out.println();
         }
     }
+    
     public static void main(String args[])
     {
         int n = 6;
