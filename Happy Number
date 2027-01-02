@@ -5,6 +5,8 @@ public boolean isHappy(int n) {
 
         while (n != 1 && !seen.contains(n)) {
             seen.add(n);
+
+            
             int sum = 0;
 
             while (n > 0) {
